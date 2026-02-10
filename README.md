@@ -1,7 +1,7 @@
 # Evently
 
 Modern tasarıma sahip, React + Vite kullanılarak geliştirilmiş
-basit bir dijital defter görevi gören CRUD uygulamasıdır.
+basit bir etkinlik yönetim (CRUD) uygulamasıdır.
 
 ## Özellikler
 - Etkinlik ekleme
@@ -22,3 +22,8 @@ Projeyi yerel ortamda çalıştırmak için:
 ```bash
 npm install
 npm run dev
+
+## Canlı Demo
+Netlify: https://teal-cuchufli-a02ff9.netlify.app/
+
+
